@@ -56,3 +56,7 @@ We submitted the exact two previously recorded local Qwen drafts to Sapling’s 
 ## Writing-stage refinement
 
 The experimental refinement separates the language gate from the writer and adds stronger source-fidelity and Syrian register guidance. [All new model trials and detector observation](V3-EVALUATION.md). Small-model prose remains imperfect; detector scores are not acceptance criteria.
+
+## Cross-model comparison
+
+[Gemma, Phi, Gemini and Qwen results](CROSS-MODEL-EVALUATION.md), including actual detector screenshots and all observed failures.
