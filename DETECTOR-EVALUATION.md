@@ -18,3 +18,7 @@ The website reported Arabic detection and used its multilingual model. Its own i
 ## بالعربي
 
 النصّان مولّدان بالذكاء الاصطناعي. فحصناهما على Sapling كما خرجا من النموذج دون تعديل بعد الفحص. صنّف الموقع كلا النصين على أنهما كتابة AI، وأظهر تحذيراً من انخفاض موثوقية فحص النصوص الأقصر من 500 حرف. النسب ليست مقياساً لجودة الكتابة أو إثباتاً لهوية الكاتب.
+
+## Follow-up observation
+
+The later refinement produced a routed draft with better preservation of source facts but an imperfect phrase. Sapling classified it as likely AI-generated (94.4%, 229 characters). See [the complete report](V3-EVALUATION.md) and [actual screenshot](qwen-v3-detector.jpg). The 20% requested target was not reached.

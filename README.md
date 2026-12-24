@@ -52,3 +52,7 @@ MIT-licensed original project by ZoZoPeak.
 ## Independent detector snapshot (limited)
 
 We submitted the exact two previously recorded local Qwen drafts to Sapling’s Arabic-capable detector. [See both screenshots and limitations](DETECTOR-EVALUATION.md). Both were flagged as AI-generated. Detector scores are not measures of writing quality or proof of authorship.
+
+## Writing-stage refinement
+
+The experimental refinement separates the language gate from the writer and adds stronger source-fidelity and Syrian register guidance. [All new model trials and detector observation](V3-EVALUATION.md). Small-model prose remains imperfect; detector scores are not acceptance criteria.
