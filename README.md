@@ -1,6 +1,8 @@
 # ZoZoPeak Natural Writing
 
-An original, dependency-free agent skill for precise, natural English and Arabic revision. It improves readability, preserves commitments, and supports formal Arabic and Syrian conversational writing. It is not a detector bypass or an automatic publisher.
+> **Status: experimental — not production-ready.** The deterministic language gate works. The tested small models still made factual and stylistic errors, and the requested detector threshold was not reached. Review any draft before use. [All measured results](CROSS-MODEL-EVALUATION.md).
+
+An experimental, dependency-free agent skill for Arabic and English drafting, register selection and factual review. Its goal is more natural, useful writing; current model evaluation does not establish reliable prose improvement. It is not a detector bypass or an automatic publisher.
 
 - `SKILL.md` — agent instructions
 - `LANGUAGE.md` — regional register and examples
