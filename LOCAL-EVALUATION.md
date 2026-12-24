@@ -34,3 +34,7 @@ The comparison below is a rendered transcript, not an actual chat UI screenshot.
 ## خلاصة بالعربي
 
 نجح النموذج المحلي Qwen3-4B بترتيب السؤالين في تجربتين: عربي أو إنكليزي، ثم فصحى أو سوري. لم نعتبر النصوص النهائية ناجحة بالكامل لأن النموذج أضاف معلومات غير مؤكدة وأسقط بعض القيود. أضفنا بوابة اختيار مستقلة لضمان ترتيب الأسئلة عند توفر Python، ونجحت اختبارات البوابة والفاحص الـ27. هذا اختبار فعلي محدود، وليس ادعاء بأن السكل يحل جميع مشاكل الكتابة أو الهلوسة.
+
+## External detector observation
+
+See [DETECTOR-EVALUATION.md](DETECTOR-EVALUATION.md) for two actual Sapling scan screenshots of these same Qwen3 outputs; neither was edited after inference.

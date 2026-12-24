@@ -49,3 +49,7 @@ python3 -m unittest -v test_audit.py test_language_gate.py
 | ![قبل](gemini-before.jpg) | ![بعد](gemini-after.jpg) |
 
 [التقييم الكامل](GEMINI-EVALUATION.md) و[النصوص الأصلية](gemini-results.json). هذه معاينة محدودة وليست ضماناً لأداء جميع النماذج. لم ننشر البوست.
+
+## فحص مستقل بكاشف AI
+
+فحصنا النصّين الخام من Qwen على Sapling دون إعادة صياغتهما. [اللقطتان ونتائج الفحص وحدوده](DETECTOR-EVALUATION.md). صنّف الموقع النصين ككتابة AI، لذلك لا نعتبر الدرجة إثباتاً للكتابة البشرية أو لجودة النص.

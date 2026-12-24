@@ -48,3 +48,7 @@ Three fresh temporary chats, same Facebook-post task, Gemini's free Adaptive mod
 Read [GEMINI-EVALUATION.md](GEMINI-EVALUATION.md) for exact setup and limitations, [all three outputs](gemini-results.json), and the [first skill trial](gemini-first-skill.jpg). This small qualitative comparison is not a general model benchmark; the revised result missed the 70-word minimum by one word. Nothing was posted to Facebook.
 
 MIT-licensed original project by ZoZoPeak.
+
+## Independent detector snapshot (limited)
+
+We submitted the exact two previously recorded local Qwen drafts to Sapling’s Arabic-capable detector. [See both screenshots and limitations](DETECTOR-EVALUATION.md). Both were flagged as AI-generated. Detector scores are not measures of writing quality or proof of authorship.
