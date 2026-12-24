@@ -5,14 +5,37 @@ An original, dependency-free agent skill for precise, natural English and Arabic
 - `SKILL.md` — agent instructions
 - `LANGUAGE.md` — regional register and examples
 - `audit.py` — local read-only lexical checks
-- `test_audit.py` — runnable regression tests
+- `test_audit.py` — lexical regression tests
+- `language_gate.py` / `test_language_gate.py` — deterministic language/register selection and tests
 - `TESTS.md` — editorial acceptance fixtures
 - `REFERENCES.md` — research provenance and limits
 - [Arabic guide](README.ar.md)
 
-To use, copy this folder into the skills directory supported by your agent, or give your agent the SKILL.md directly. Example: "Use zozopeak-natural-writing in Natural mode; revise my draft in Syrian Arabic, preserve the links, and return only the draft." Requires no API key. The optional checker uses Python 3. Run `python3 -m unittest -v test_audit.py` from the folder. No network access is needed.
+To use, copy this folder into the skills directory supported by your agent, or give your agent the SKILL.md directly. Example: "Use zozopeak-natural-writing in Natural mode; revise my draft in Syrian Arabic, preserve the links, and return only the draft." Requires no API key. The optional checker uses Python 3. Run `python3 -m unittest -v test_audit.py test_language_gate.py` from the folder. No network access is needed.
 
 Created independently from public feature descriptions; no Agensi skill files were retrieved, reproduced or modified. See REFERENCES.md.
+
+## Our interactive language workflow
+
+Asked to write a Facebook post without specifying its output language? The agent asks **Arabic or English?** If Arabic is selected, it asks **MSA or Syrian dialect?** It waits for each answer, then writes in the selected style. It skips choices already provided. Other dialects are supported when explicitly chosen.
+
+This logic is part of SKILL.md. Agents with Python can invoke a read-only helper to reliably route the conversation, even when small local models would otherwise repeat questions:
+
+```bash
+python3 language_gate.py --topic-known
+python3 language_gate.py --language arabic --topic-known
+python3 language_gate.py --language arabic --register syrian --topic-known
+```
+
+The first two calls return one question; the final one returns `stage=draft`. The helper is not the LLM and does not generate a post; it only decides the next stage. The writing model then receives the selected register.
+
+## Actual local-model comparison
+
+Tested on CPU using Qwen3-4B-Instruct-2507 (4-bit), independent of Gemini. Two separate tasks both produced the requested language question and then the Syrian/MSA question in the correct order. Prose quality is not guaranteed: both baseline and guided drafts still contain factual or stylistic errors.
+
+![Actual local inference comparison, rendered from transcript](local-comparison.png)
+
+[Method, observed failures and results](LOCAL-EVALUATION.md) · [Raw requests and replies](LOCAL-EVALUATION.json)
 
 ## Real Gemini comparison
 

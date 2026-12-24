@@ -9,3 +9,7 @@ This package is a fresh, independently authored implementation addressing genera
 Original additions to our implementation: explicit Arabic registers, preservation inventory, edit modes, a deterministic lexical-diff checker, tests, examples, hold-back of unsupported claims, safe handling of instructions in source text, and a semantic review gate. These are independently specified capabilities, not claims the upstream lacks all of them.
 
 No third-party component or paid tool dependency. This independently authored version is published free under MIT; no Agensi marketplace submission performed. No detector score or guaranteed authorship claim.
+
+## Independent local inference
+
+Model sources: [Qwen2.5-1.5B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) (official Q4_K_M, Apache-2.0), [Qwen3-4B-Instruct-2507](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) (base model) and [bartowski GGUF conversion](https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF). Local runner: [llama.cpp b13683](https://github.com/ggml-org/llama.cpp/releases/tag/b13683). The weights and runner binaries are not distributed in this repository. Model inference tests did not access the prior private training project or train any weights.
